@@ -20,11 +20,10 @@ npm install
 npm start
 
 
-
-## 🌐 Live Demo
+🌐 Live Demo
 https://toodolist-gamma.vercel.app/
 
-# 👨‍💻 Author
+👨‍💻 Author
 
 Built by Nobleic
 
